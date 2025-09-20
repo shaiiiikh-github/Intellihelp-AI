@@ -1,51 +1,80 @@
-.chat-page { padding: 2rem; height: 100%; display: flex; flex-direction: column; box-sizing: border-box; }
+/* Main layout for the user-side chat page */
+.chat-page {
+  padding: 2rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box; /* Ensures padding is included in the height */
+}
+
 .chat-page-header {
-  display: flex; justify-content: space-between; align-items: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   margin-bottom: 2rem;
+  flex-shrink: 0; /* Prevents header from shrinking */
 }
-.chat-page-header h1 { font-size: 1.8rem; font-weight: 600; margin: 0; }
+
+.chat-page-header h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin: 0;
+}
+
 .chat-page-header .history-btn {
-  padding: 0.7rem 1.2rem; border: 1px solid #EAEAEA;
-  background-color: #fff; border-radius: 6px; cursor: pointer; font-weight: 500;
+  padding: 0.7rem 1.2rem;
+  border: 1px solid #EAEAEA;
+  background-color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
 }
-.main-input-bar { position: relative; margin-bottom: 2rem; }
+
+.main-input-bar {
+  position: relative;
+  margin-bottom: 2rem;
+  flex-shrink: 0;
+}
+
 .main-input-bar input {
-  width: 100%; padding: 1rem 1rem 1rem 2.5rem; box-sizing: border-box;
-  border-radius: 6px; border: 1px solid #EAEAEA; font-size: 1rem;
+  width: 100%;
+  padding: 1rem 1rem 1rem 2.5rem;
+  box-sizing: border-box;
+  border-radius: 6px;
+  border: 1px solid #EAEAEA;
+  font-size: 1rem;
 }
+
 .main-input-bar .icon {
-  position: absolute; left: 0.8rem; top: 50%;
-  transform: translateY(-50%); color: #888;
+  position: absolute;
+  left: 0.8rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
 }
+
+/* Updated for a single-column layout */
 .chat-content-area {
-  display: flex; gap: 2rem; flex-grow: 1; min-height: 0;
+  display: flex;
+  flex-grow: 1; /* Allows this area to fill remaining space */
+  min-height: 0; /* Crucial for flexbox children to scroll correctly */
 }
+
+/* The main chat panel now takes up the full width */
 .chat-main-panel {
-  flex: 2; display: flex; flex-direction: column;
-  background-color: #fff; border: 1px solid #EAEAEA;
-  border-radius: 8px; overflow: hidden;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  border: 1px solid #EAEAEA;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
 }
-.chat-side-panel { flex: 1; display: flex; flex-direction: column; gap: 1.5rem; }
-.quick-actions-card, .notifications-card {
-  background-color: #fff; border: 1px solid #EAEAEA;
-  border-radius: 8px; padding: 1.5rem;
+
+/* Ensure the ChatWindow inside fills the panel */
+.chat-main-panel .chat-window {
+  box-shadow: none;
+  border-radius: 0;
+  height: 100%;
 }
-.quick-actions-card h3, .notifications-card h3 { margin: 0 0 1rem 0; }
-.actions-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-.action-button {
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
-  gap: 0.5rem; padding: 1rem; background-color: #F5F7FA;
-  border: 1px solid #EAEAEA; border-radius: 6px; cursor: pointer;
-  text-align: center; transition: background-color 0.2s;
-}
-.action-button:hover { background-color: #eef1f5; }
-.action-button .icon { font-size: 1.5rem; color: #4A90E2; }
-.notification-list { list-style: none; padding: 0; margin: 0; }
-.notification-item {
-  display: flex; align-items: flex-start;
-  gap: 1rem; margin-bottom: 1rem;
-}
-.notification-item .icon { font-size: 1.2rem; margin-top: 0.2rem; color: #888; }
-.notification-item p { margin: 0; line-height: 1.4; }
-.notification-item p strong { display: block; }
-.chat-main-panel .chat-window { box-shadow: none; border-radius: 0; height: 100%; }

@@ -17,14 +17,8 @@ const Dashboard = () => {
           icon={<FiTrendingUp />} title="Queries Solved" value="1,245"
           change="12% increase" changeType="positive"
         />
-        <StatCard
-          icon={<FiAlertTriangle />} title="Errors Reduced" value="87"
-          change="8% decrease" changeType="positive"
-        />
-        <StatCard
-          icon={<FiClock />} title="Time Saved (Est.)" value="230 hrs"
-          change="This month" changeType="neutral"
-        />
+        
+        
         <div className="grid-col-span-2">
           <RecentUploads />
         </div>
