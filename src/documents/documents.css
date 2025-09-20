@@ -1,0 +1,66 @@
+.documents-page { display: flex; height: 100vh; background-color: #fff; }
+.machine-list-sidebar {
+  width: 300px; border-right: 1px solid #EAEAEA;
+  background-color: #F5F7FA; display: flex; flex-direction: column;
+}
+.machine-list-header { padding: 1.5rem; border-bottom: 1px solid #EAEAEA; }
+.machine-list-header h2 { margin: 0; font-size: 1.5rem; }
+.machine-list { list-style: none; padding: 0; margin: 0; overflow-y: auto; }
+.machine-item {
+  padding: 1rem 1.5rem; cursor: pointer;
+  border-bottom: 1px solid #EAEAEA; transition: background-color 0.2s;
+}
+.machine-item:hover { background-color: #eef1f5; }
+.machine-item.active { background-color: #4A90E2; color: #fff; font-weight: bold; }
+.machine-item p { margin: 0; }
+.machine-item span { font-size: 0.8rem; opacity: 0.7; }
+.document-viewer { flex-grow: 1; padding: 2rem; overflow-y: auto; }
+.document-viewer-placeholder {
+  display: flex; justify-content: center; align-items: center;
+  height: 100%; text-align: center; color: #888; font-size: 1.2rem;
+}
+.document-viewer-header {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  margin-bottom: 2rem;
+}
+.document-viewer-header h3 { font-size: 2rem; margin: 0 0 0.5rem 0; }
+.document-viewer-header p { color: #888; margin: 0; }
+.document-list { list-style: none; padding: 0; margin: 0; }
+.document-item {
+  display: flex; align-items: center; padding: 1rem;
+  border: 1px solid #EAEAEA; border-radius: 8px; margin-bottom: 1rem;
+}
+.document-icon { font-size: 2rem; margin-right: 1rem; color: #D0021B; }
+.document-info { flex-grow: 1; }
+.document-info p { margin: 0; font-weight: 500; }
+.document-info span { font-size: 0.85rem; color: #888; }
+.view-btn {
+  padding: 0.6rem 1.2rem; text-decoration: none; color: #fff;
+  background-color: #4A90E2; border-radius: 6px; transition: background-color 0.2s;
+}
+.view-btn:hover { background-color: #3a82d1; }
+.upload-btn {
+  display: flex; align-items: center; gap: 8px; padding: 0.7rem 1.2rem;
+  background-color: #4A90E2; color: #fff; border: none; border-radius: 6px;
+  cursor: pointer; font-size: 0.9rem; font-weight: 600;
+  transition: background-color 0.2s; white-space: nowrap;
+}
+.upload-btn:hover { background-color: #3a82d1; }
+/* Modal styles */
+.modal-overlay {
+  position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6); display: flex;
+  justify-content: center; align-items: center; z-index: 2000;
+}
+.modal-content {
+  background-color: #fff; padding: 2rem; border-radius: 8px;
+  width: 100%; max-width: 500px; box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+.modal-content h3 { margin-top: 0; }
+.form-group { margin-bottom: 1rem; }
+.form-group label { display: block; margin-bottom: 0.5rem; font-weight: 600; }
+.form-group input { width: 100%; padding: 0.7rem; border: 1px solid #ccc; border-radius: 6px; }
+.modal-actions { display: flex; justify-content: flex-end; gap: 1rem; margin-top: 2rem; }
+.modal-actions button { padding: 0.7rem 1.5rem; border-radius: 6px; border: none; cursor: pointer; }
+.btn-save { background-color: #4A90E2; color: #fff; }
+.btn-cancel { background-color: #f0f0f0; }
